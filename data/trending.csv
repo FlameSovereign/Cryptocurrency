@@ -829,3 +829,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-11-28 17:45,8,evaa-protocol,EVAA,EVAA Protocol,825,2.491136801,89.39
 2026-11-28 17:45,9,pudgy-penguins,PENGU,Pudgy Penguins,131,0.004271981918,-3.737
 2026-11-28 17:45,10,sui,SUI,Sui,31,0.6582840214,-1.767
+2026-11-28 23:55,1,world-liberty-financial,WLFI,World Liberty Financial,91,0.01710776375,-52.77
+2026-11-28 23:55,2,zylo-ecosystem,ZYLO,Zylo Ecosystem,708,0.02457280872,-0.2882
+2026-11-28 23:55,3,optimism,OP,Optimism,176,0.06970502843,-1.982
+2026-11-28 23:55,4,usd1-wlfi,USD1,USD1,32,0.9983909769,-0.1537
+2026-11-28 23:55,5,solana,SOL,Solana,7,70.59975035,-1.223
+2026-11-28 23:55,6,bittensor,TAO,Bittensor,38,181.736033,-2.528
+2026-11-28 23:55,7,pudgy-penguins,PENGU,Pudgy Penguins,131,0.00430092537,-3.502
+2026-11-28 23:55,8,monero,XMR,Monero,14,435.0011076,6.089
+2026-11-28 23:55,9,official-trump,TRUMP,Official Trump,146,0.7590741947,-13.54
+2026-11-28 23:55,10,monad,MON,Monad,140,0.009413311618,-7.208
