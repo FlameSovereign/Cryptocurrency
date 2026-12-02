@@ -889,3 +889,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-01 06:02,8,ethereum,ETH,Ethereum,2,1697.432087,1.432
 2026-12-01 06:02,9,pearl-2,PEARL,Pearl,85,1.696382849,4.18
 2026-12-01 06:02,10,river,RIVER,River,411,1.145081053,119
+2026-12-02 03:25,1,world-liberty-financial,WLFI,World Liberty Financial,109,0.01482339911,0.2558
+2026-12-02 03:25,2,evaa-protocol,EVAA,EVAA Protocol,264,12.92070126,-8.202
+2026-12-02 03:25,3,bitcoin,BTC,Bitcoin,1,59784.30403,-0.8822
+2026-12-02 03:25,4,extended-2,XTEN,Extended,446,0.1368994044,-1.534
+2026-12-02 03:25,5,pearl-2,PEARL,Pearl,85,1.647153151,-2.358
+2026-12-02 03:25,6,official-trump,TRUMP,Official Trump,140,0.8153520365,1.09
+2026-12-02 03:25,7,hyperliquid,HYPE,Hyperliquid,10,66.92030258,-3.556
+2026-12-02 03:25,8,ethereum,ETH,Ethereum,2,1663.773551,-2.068
+2026-12-02 03:25,9,near,NEAR,NEAR Protocol,23,3.104905831,-5.917
+2026-12-02 03:25,10,pudgy-penguins,PENGU,Pudgy Penguins,124,0.004409142718,-3.705
