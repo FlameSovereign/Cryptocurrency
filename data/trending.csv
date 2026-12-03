@@ -899,3 +899,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-02 03:25,8,ethereum,ETH,Ethereum,2,1663.773551,-2.068
 2026-12-02 03:25,9,near,NEAR,NEAR Protocol,23,3.104905831,-5.917
 2026-12-02 03:25,10,pudgy-penguins,PENGU,Pudgy Penguins,124,0.004409142718,-3.705
+2026-12-03 03:00,1,ritual,RITUAL,Ritual,93,0.2795301179,1195
+2026-12-03 03:00,2,pudgy-penguins,PENGU,Pudgy Penguins,124,0.004476511659,1.577
+2026-12-03 03:00,3,apecoin,APE,ApeCoin,358,0.0578645396,-18.38
+2026-12-03 03:00,4,river,RIVER,River,426,1.068548986,39.86
+2026-12-03 03:00,5,billions-network,BILL,Billions Network,922,0.005683524704,36.07
+2026-12-03 03:00,6,memecoin-2,MEME,Memecoin,456,0.0006203198765,114.4
+2026-12-03 03:00,7,world-liberty-financial,WLFI,World Liberty Financial,114,0.01299041237,-12.54
+2026-12-03 03:00,8,the-open-network,GRAM,Gram (prev. Toncoin),31,0.9286716992,-4.691
+2026-12-03 03:00,9,hyperliquid,HYPE,Hyperliquid,10,63.92351931,-4.198
+2026-12-03 03:00,10,pi-network,PI,Pi Network,90,0.04910430227,1.777
