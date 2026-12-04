@@ -929,3 +929,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-04 15:16,8,solana,SOL,Solana,7,64.57604907,-2.315
 2026-12-04 15:16,9,quantum-resistant-ledger,QRL,Quantum Resistant Ledger,207,1.548191857,-13.59
 2026-12-04 15:16,10,hyperliquid,HYPE,Hyperliquid,11,62.57533746,-0.8051
+2026-12-04 22:41,1,bitcoin,BTC,Bitcoin,1,48151.07806,-10.99
+2026-12-04 22:41,2,solana,SOL,Solana,7,60.71894045,-13.87
+2026-12-04 22:41,3,zcash,ZEC,Zcash,10,926.7228097,-4.013
+2026-12-04 22:41,4,algorand,ALGO,Algorand,69,0.09724975279,3.121
+2026-12-04 22:41,5,world-liberty-financial,WLFI,World Liberty Financial,130,0.009329237851,-21.7
+2026-12-04 22:41,6,ripple,XRP,XRP,6,0.767043978,-12.03
+2026-12-04 22:41,7,starknet,STRK,Starknet,125,0.031887994,-12.57
+2026-12-04 22:41,8,near,NEAR,NEAR Protocol,21,3.166119113,-10.44
+2026-12-04 22:41,9,hyperliquid,HYPE,Hyperliquid,11,62.20635203,-6.601
+2026-12-04 22:41,10,ethereum,ETH,Ethereum,2,1500.299793,-8.756
