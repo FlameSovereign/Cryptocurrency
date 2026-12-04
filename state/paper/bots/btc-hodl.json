@@ -2,10 +2,10 @@
   "bot": "btc-hodl",
   "created_ms": 1793403433448,
   "last": {
-    "candle_close": "2026-12-03 00:00:00",
-    "equity": 68.33168236992354,
+    "candle_close": "2026-12-04 00:00:00",
+    "equity": 66.01927239905683,
     "event": null,
-    "price": 52938.8,
+    "price": 51147.3,
     "reason": "拿住不动",
     "signal": 1.0,
     "target": 1.0
@@ -14,11 +14,11 @@
   "orders": [
     "t-ks-27dee6-mvvm3lk8"
   ],
-  "runs": 107,
+  "runs": 108,
   "strategy": "hodl",
   "symbol": "BTC/USDT",
   "timeframe": "1d",
-  "updated_ms": 1796296592995,
+  "updated_ms": 1796370290312,
   "wallet": {
     "budget": 100.0,
     "cash": 0.0,
