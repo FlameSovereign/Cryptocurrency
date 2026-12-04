@@ -909,3 +909,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-03 03:00,8,the-open-network,GRAM,Gram (prev. Toncoin),31,0.9286716992,-4.691
 2026-12-03 03:00,9,hyperliquid,HYPE,Hyperliquid,10,63.92351931,-4.198
 2026-12-03 03:00,10,pi-network,PI,Pi Network,90,0.04910430227,1.777
+2026-12-04 04:44,1,bitcoin,BTC,Bitcoin,1,51898.25098,-12
+2026-12-04 04:44,2,quantum-resistant-ledger,QRL,Quantum Resistant Ledger,204,1.590359094,37.75
+2026-12-04 04:44,3,evaa-protocol,EVAA,EVAA Protocol,781,2.389644747,-82.94
+2026-12-04 04:44,4,ethereum,ETH,Ethereum,2,1583.118888,-4.316
+2026-12-04 04:44,5,quantus,QTC,Quantus,835,41.418586,26.03
+2026-12-04 04:44,6,pudgy-penguins,PENGU,Pudgy Penguins,135,0.003918425437,-12.23
+2026-12-04 04:44,7,algorand,ALGO,Algorand,71,0.09516678735,18.15
+2026-12-04 04:44,8,solana,SOL,Solana,7,67.74750942,-4.528
+2026-12-04 04:44,9,pearl-2,PEARL,Pearl,84,1.563522952,6.112
+2026-12-04 04:44,10,zcash,ZEC,Zcash,10,911.8757882,17.93
