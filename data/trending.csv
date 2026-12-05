@@ -949,3 +949,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-05 08:19,8,sui,SUI,Sui,32,0.5657325337,-10.39
 2026-12-05 08:19,9,zcash,ZEC,Zcash,10,844.2836214,-5.173
 2026-12-05 08:19,10,quantus,QTC,Quantus,689,51.46511576,2.331
+2026-12-05 18:22,1,algorand,ALGO,Algorand,56,0.128373408,35
+2026-12-05 18:22,2,bitcoin,BTC,Bitcoin,1,44301.70276,-10.87
+2026-12-05 18:22,3,starknet,STRK,Starknet,100,0.04635741394,41.02
+2026-12-05 18:22,4,quantum-resistant-ledger,QRL,Quantum Resistant Ledger,184,1.664073216,24.43
+2026-12-05 18:22,5,nervos-network,CKB,Nervos Network,246,0.001639222519,79.05
+2026-12-05 18:22,6,quantus,QTC,Quantus,590,62.23432909,39.82
+2026-12-05 18:22,7,pudgy-penguins,PENGU,Pudgy Penguins,137,0.003388699654,-10.29
+2026-12-05 18:22,8,solana,SOL,Solana,7,56.80704163,-10.15
+2026-12-05 18:22,9,zcash,ZEC,Zcash,11,827.0045416,-9.272
+2026-12-05 18:22,10,hyperliquid,HYPE,Hyperliquid,10,59.69172422,-3.571
