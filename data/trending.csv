@@ -939,3 +939,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-04 22:41,8,near,NEAR,NEAR Protocol,21,3.166119113,-10.44
 2026-12-04 22:41,9,hyperliquid,HYPE,Hyperliquid,11,62.20635203,-6.601
 2026-12-04 22:41,10,ethereum,ETH,Ethereum,2,1500.299793,-8.756
+2026-12-05 08:19,1,bitcoin,BTC,Bitcoin,1,44843.37128,-11.22
+2026-12-05 08:19,2,hyperliquid,HYPE,Hyperliquid,11,59.8968706,-4.618
+2026-12-05 08:19,3,solana,SOL,Solana,7,57.50922051,-13.76
+2026-12-05 08:19,4,near,NEAR,NEAR Protocol,22,2.86267496,-13.2
+2026-12-05 08:19,5,ethereum,ETH,Ethereum,3,1405.45507,-8.914
+2026-12-05 08:19,6,algorand,ALGO,Algorand,64,0.1058473623,7.57
+2026-12-05 08:19,7,starknet,STRK,Starknet,116,0.03867434538,25.97
+2026-12-05 08:19,8,sui,SUI,Sui,32,0.5657325337,-10.39
+2026-12-05 08:19,9,zcash,ZEC,Zcash,10,844.2836214,-5.173
+2026-12-05 08:19,10,quantus,QTC,Quantus,689,51.46511576,2.331
