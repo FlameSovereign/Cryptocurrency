@@ -969,3 +969,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-06 00:29,8,nervos-network,CKB,Nervos Network,238,0.001800603947,82.01
 2026-12-06 00:29,9,pearl-2,PEARL,Pearl,88,1.364454594,-3.645
 2026-12-06 00:29,10,lighter,LIT,Lighter,90,2.096850802,-1.4
+2026-12-06 08:03,1,starknet,STRK,Starknet,91,0.06425227799,66.93
+2026-12-06 08:03,2,bitcoin,BTC,Bitcoin,1,43880.81813,-1.894
+2026-12-06 08:03,3,algorand,ALGO,Algorand,59,0.1198123918,12.14
+2026-12-06 08:03,4,hyperliquid,HYPE,Hyperliquid,10,60.44350252,1.023
+2026-12-06 08:03,5,solana,SOL,Solana,7,59.14572285,2.6
+2026-12-06 08:03,6,near,NEAR,NEAR Protocol,22,2.844999963,-0.5477
+2026-12-06 08:03,7,quantus,QTC,Quantus,665,53.76793216,5.427
+2026-12-06 08:03,8,pudgy-penguins,PENGU,Pudgy Penguins,138,0.003390313196,-0.6472
+2026-12-06 08:03,9,ethereum,ETH,Ethereum,3,1396.516709,-0.6896
+2026-12-06 08:03,10,zcash,ZEC,Zcash,11,817.8682941,-3.524
