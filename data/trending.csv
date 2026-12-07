@@ -989,3 +989,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-06 18:09,8,railgun,RAIL,Railgun,383,0.7966480559,-21.07
 2026-12-06 18:09,9,power-protocol,POWER,Power Protocol,482,0.161631713,175.8
 2026-12-06 18:09,10,bittensor,TAO,Bittensor,41,156.0791714,8.266
+2026-12-07 00:34,1,bitcoin,BTC,Bitcoin,1,46575.67182,7.915
+2026-12-07 00:34,2,official-trump,TRUMP,Official Trump,133,0.7327603465,-2.785
+2026-12-07 00:34,3,pudgy-penguins,PENGU,Pudgy Penguins,134,0.003510348939,3.09
+2026-12-07 00:34,4,starknet,STRK,Starknet,100,0.05563291313,-11.35
+2026-12-07 00:34,5,quantus,QTC,Quantus,812,39.96033686,-33.16
+2026-12-07 00:34,6,near,NEAR,NEAR Protocol,22,2.894070275,2.824
+2026-12-07 00:34,7,algorand,ALGO,Algorand,61,0.1221027724,-5.209
+2026-12-07 00:34,8,ethereum,ETH,Ethereum,2,1432.995455,7.361
+2026-12-07 00:34,9,qanplatform,QANX,QANplatform,469,0.02043484135,12.75
+2026-12-07 00:34,10,zcash,ZEC,Zcash,11,811.8914733,-2.203
