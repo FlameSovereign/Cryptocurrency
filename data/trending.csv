@@ -1009,3 +1009,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-07 08:51,8,plasma,XPL,Plasma,198,0.02405841332,0.3152
 2026-12-07 08:51,9,ethereum,ETH,Ethereum,2,1500.234479,7.386
 2026-12-07 08:51,10,ripple,XRP,XRP,6,0.8054603083,8.286
+2026-12-07 23:12,1,bitcoin,BTC,Bitcoin,1,47666.70744,3.06
+2026-12-07 23:12,2,official-trump,TRUMP,Official Trump,130,0.754215643,2.657
+2026-12-07 23:12,3,zetachain,ZETA,ZetaChain,271,0.04361754162,31.38
+2026-12-07 23:12,4,hyperliquid,HYPE,Hyperliquid,10,58.15463489,-6.777
+2026-12-07 23:12,5,starknet,STRK,Starknet,99,0.05334628748,-10.42
+2026-12-07 23:12,6,ripple,XRP,XRP,6,0.7937612985,3.181
+2026-12-07 23:12,7,algorand,ALGO,Algorand,63,0.1111997958,-12.83
+2026-12-07 23:12,8,pearl-2,PEARL,Pearl,85,1.453912419,4.196
+2026-12-07 23:12,9,ethereum,ETH,Ethereum,2,1453.091462,1.174
+2026-12-07 23:12,10,pudgy-penguins,PENGU,Pudgy Penguins,138,0.003413387237,-2.198
