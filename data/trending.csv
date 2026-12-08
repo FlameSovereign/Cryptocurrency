@@ -1029,3 +1029,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-08 11:11,8,the-sandbox,SAND,The Sandbox,245,0.02935745172,0.9438
 2026-12-08 11:11,9,algorand,ALGO,Algorand,64,0.1087110407,-7.932
 2026-12-08 11:11,10,extended-2,XTEN,Extended,439,0.128887701,26.03
+2026-12-08 23:43,1,official-trump,TRUMP,Official Trump,132,0.7405116115,-1.991
+2026-12-08 23:43,2,solana,SOL,Solana,7,60.01269475,1.025
+2026-12-08 23:43,3,pudgy-penguins,PENGU,Pudgy Penguins,137,0.003391832633,-0.7089
+2026-12-08 23:43,4,bitcoin,BTC,Bitcoin,1,47430.99298,-0.6574
+2026-12-08 23:43,5,hyperliquid,HYPE,Hyperliquid,10,59.93412682,3.37
+2026-12-08 23:43,6,ethereum,ETH,Ethereum,2,1433.769604,-1.325
+2026-12-08 23:43,7,ethena,ENA,Ethena,49,0.109961109,23.89
+2026-12-08 23:43,8,near,NEAR,NEAR Protocol,22,2.943566791,0.2436
+2026-12-08 23:43,9,starknet,STRK,Starknet,102,0.04871352349,-8.015
+2026-12-08 23:43,10,pearl-2,PEARL,Pearl,89,1.347317964,-6.938
