@@ -2,17 +2,17 @@
   "bot": "alt-rotation",
   "created_ms": 1793403431442,
   "last": {
-    "candle_close": "2026-12-08 00:00:00",
+    "candle_close": "2026-12-09 00:00:00",
     "equity": 100.0,
     "event": null,
     "holding": null,
     "price": null,
-    "reason": "最强的 DOGE 也只有 -32.2%（近 30 根），拿现金观望",
+    "reason": "最强的 DOGE 也只有 -29.6%（近 30 根），拿现金观望",
     "target": null
   },
   "mode": "paper",
   "orders": [],
-  "runs": 120,
+  "runs": 121,
   "strategy": "rotation",
   "symbol": "",
   "symbols": [
@@ -23,7 +23,7 @@
     "GT/USDT"
   ],
   "timeframe": "1d",
-  "updated_ms": 1796747397947,
+  "updated_ms": 1796783238602,
   "wallet": {
     "budget": 100.0,
     "cash": 100.0,
