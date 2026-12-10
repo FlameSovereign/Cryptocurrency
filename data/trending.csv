@@ -1049,3 +1049,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-09 11:54,8,ethereum,ETH,Ethereum,2,1442.910293,-1.048
 2026-12-09 11:54,9,hyperliquid,HYPE,Hyperliquid,10,61.31553587,2.235
 2026-12-09 11:54,10,zcash,ZEC,Zcash,11,767.3550946,0.607
+2026-12-10 03:32,1,bitcoin,BTC,Bitcoin,1,49078.51772,4.44
+2026-12-10 03:32,2,saturn,STRN,Saturn,755,0.1122116184,0
+2026-12-10 03:32,3,pudgy-penguins,PENGU,Pudgy Penguins,140,0.003338348946,0.9025
+2026-12-10 03:32,4,solana,SOL,Solana,7,61.08727645,3.439
+2026-12-10 03:32,5,venice-token,VVV,Venice Token,56,25.57789139,14.17
+2026-12-10 03:32,6,ethena,ENA,Ethena,53,0.09983253705,-6.875
+2026-12-10 03:32,7,hyperliquid,HYPE,Hyperliquid,10,63.00796169,7.691
+2026-12-10 03:32,8,starknet,STRK,Starknet,110,0.04234540588,-6.296
+2026-12-10 03:32,9,near,NEAR,NEAR Protocol,23,2.791219012,-1.344
+2026-12-10 03:32,10,zcash,ZEC,Zcash,11,805.7506888,8.141
