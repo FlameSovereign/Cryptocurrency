@@ -2,10 +2,10 @@
   "bot": "btc-monkey",
   "created_ms": 1793403433926,
   "last": {
-    "candle_close": "2026-12-13 00:00:00",
-    "equity": 75.17082046584598,
+    "candle_close": "2026-12-14 00:00:00",
+    "equity": 74.53704120506998,
     "event": null,
-    "price": 47715.7,
+    "price": 47313.4,
     "reason": "猴子说：梭！",
     "signal": 1.0,
     "target": 1.0
@@ -16,11 +16,11 @@
     "t-ks-1734f1-mw4aq2k0",
     "t-ks-1734f1-mwoe3agx"
   ],
-  "runs": 128,
+  "runs": 129,
   "strategy": "monkey",
   "symbol": "BTC/USDT",
   "timeframe": "1d",
-  "updated_ms": 1797167236936,
+  "updated_ms": 1797222088889,
   "wallet": {
     "budget": 100.0,
     "cash": 0.0,
