@@ -1119,3 +1119,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-14 05:51,8,pi-network,PI,Pi Network,75,0.06576501007,19.84
 2026-12-14 05:51,9,starknet,STRK,Starknet,113,0.03890345454,5.353
 2026-12-14 05:51,10,peaq-2,PEAQ,peaq,361,0.01968411384,1.201
+2026-12-15 02:32,1,bitcoin,BTC,Bitcoin,1,45490.52364,-4.366
+2026-12-15 02:32,2,near,NEAR,NEAR Protocol,24,2.269796159,-9.917
+2026-12-15 02:32,3,zcash,ZEC,Zcash,11,631.4194837,-12.07
+2026-12-15 02:32,4,ondo-finance,ONDO,Ondo,62,0.2002089371,-6.607
+2026-12-15 02:32,5,venice-token,VVV,Venice Token,61,21.06211459,-9.782
+2026-12-15 02:32,6,solana,SOL,Solana,7,55.49821711,-3.489
+2026-12-15 02:32,7,chainlink,LINK,Chainlink,17,6.858331208,-5.29
+2026-12-15 02:32,8,ethereum,ETH,Ethereum,3,1389.408113,-5.632
+2026-12-15 02:32,9,memecoin-2,MEME,Memecoin,576,0.0004020175403,23.04
+2026-12-15 02:32,10,hyperliquid,HYPE,Hyperliquid,10,60.734068,-0.4595
