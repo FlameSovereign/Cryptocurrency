@@ -1139,3 +1139,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-15 23:43,8,solana,SOL,Solana,7,54.75725856,-1.517
 2026-12-15 23:43,9,peanut-the-squirrel,PNUT,Peanut the Squirrel,844,0.0141970734,-34.01
 2026-12-15 23:43,10,frax-share,FRAX,Frax (prev. FXS),449,0.3126727288,89.47
+2026-12-16 11:54,1,frax-share,FRAX,Frax (prev. FXS),428,0.3307642973,69.73
+2026-12-16 11:54,2,bitcoin,BTC,Bitcoin,1,43890.62804,-3.279
+2026-12-16 11:54,3,venice-token,VVV,Venice Token,57,25.29123139,15.92
+2026-12-16 11:54,4,starknet,STRK,Starknet,107,0.04148810849,-3.483
+2026-12-16 11:54,5,pearl-2,PEARL,Pearl,79,1.622271532,9.518
+2026-12-16 11:54,6,hyperliquid,HYPE,Hyperliquid,10,63.93567599,4.543
+2026-12-16 11:54,7,pons,PONS,Pons,231,0.1441347596,4.487
+2026-12-16 11:54,8,solana,SOL,Solana,7,55.30384154,-0.8162
+2026-12-16 11:54,9,dogecoin,DOGE,Dogecoin,14,0.04354256161,-3.328
+2026-12-16 11:54,10,power-protocol,POWER,Power Protocol,458,0.1726284944,51.55
