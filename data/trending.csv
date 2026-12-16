@@ -1149,3 +1149,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-16 11:54,8,solana,SOL,Solana,7,55.30384154,-0.8162
 2026-12-16 11:54,9,dogecoin,DOGE,Dogecoin,14,0.04354256161,-3.328
 2026-12-16 11:54,10,power-protocol,POWER,Power Protocol,458,0.1726284944,51.55
+2026-12-16 21:21,1,bitcoin,BTC,Bitcoin,1,43772.36724,-3.483
+2026-12-16 21:21,2,solana,SOL,Solana,7,53.83358112,-3.542
+2026-12-16 21:21,3,near,NEAR,NEAR Protocol,25,2.217196592,-6.126
+2026-12-16 21:21,4,bittensor,TAO,Bittensor,42,149.5767353,2.657
+2026-12-16 21:21,5,hyperliquid,HYPE,Hyperliquid,10,62.68749986,-1.237
+2026-12-16 21:21,6,quant-network,QNT,Quant,46,110.2104749,-4.584
+2026-12-16 21:21,7,venice-token,VVV,Venice Token,58,24.42486959,5.647
+2026-12-16 21:21,8,sui,SUI,Sui,37,0.5265268548,-2.661
+2026-12-16 21:21,9,pi-network,PI,Pi Network,84,0.05124447582,-2.266
+2026-12-16 21:21,10,litecoin,LTC,Litecoin,23,40.28668799,0.4123
