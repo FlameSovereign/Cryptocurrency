@@ -1209,3 +1209,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-18 05:50,8,lighter,LIT,Lighter,85,2.447901279,-0.1166
 2026-12-18 05:50,9,notcoin,NOT,Notcoin,528,0.0002928329791,-43.64
 2026-12-18 05:50,10,venice-token,VVV,Venice Token,55,26.11708252,3.979
+2026-12-18 13:15,1,natix-network,NATIX,NATIX Network,810,0.0002473913659,-5.694
+2026-12-18 13:15,2,bitcoin,BTC,Bitcoin,1,44242.49662,-2.876
+2026-12-18 13:15,3,aave,AAVE,Aave,53,91.7803932,0.005064
+2026-12-18 13:15,4,pi-network,PI,Pi Network,85,0.05327714224,0.8171
+2026-12-18 13:15,5,venice-token,VVV,Venice Token,54,26.6633876,1.633
+2026-12-18 13:15,6,bittensor,TAO,Bittensor,42,156.6485464,-2.249
+2026-12-18 13:15,7,genlayer,GEN,GenLayer,749,0.02594904196,-7.68
+2026-12-18 13:15,8,near,NEAR,NEAR Protocol,25,2.253815059,-3.051
+2026-12-18 13:15,9,ethereum,ETH,Ethereum,2,1432.884031,-0.4946
+2026-12-18 13:15,10,tacit-token,TAC,Tacit Token,556,1.403794612,25.49
