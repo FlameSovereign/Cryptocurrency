@@ -1199,3 +1199,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-17 22:25,8,venice-token,VVV,Venice Token,55,26.43505241,6.821
 2026-12-17 22:25,9,notcoin,NOT,Notcoin,492,0.0003298179552,49
 2026-12-17 22:25,10,sei-network,SEI,Sei,141,0.03069705337,7.532
+2026-12-18 05:50,1,bitcoin,BTC,Bitcoin,1,44782.48336,-0.561
+2026-12-18 05:50,2,ethena,ENA,Ethena,48,0.1168347017,7.61
+2026-12-18 05:50,3,pi-network,PI,Pi Network,87,0.05040219715,-3.673
+2026-12-18 05:50,4,hyperliquid,HYPE,Hyperliquid,10,63.26895833,-3.553
+2026-12-18 05:50,5,ethereum,ETH,Ethereum,2,1431.422791,2.122
+2026-12-18 05:50,6,bittensor,TAO,Bittensor,42,159.4708531,2.114
+2026-12-18 05:50,7,zcash,ZEC,Zcash,11,650.0014405,-1.206
+2026-12-18 05:50,8,lighter,LIT,Lighter,85,2.447901279,-0.1166
+2026-12-18 05:50,9,notcoin,NOT,Notcoin,528,0.0002928329791,-43.64
+2026-12-18 05:50,10,venice-token,VVV,Venice Token,55,26.11708252,3.979
