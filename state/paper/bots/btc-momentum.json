@@ -2,33 +2,35 @@
   "bot": "btc-momentum",
   "created_ms": 1793403431442,
   "last": {
-    "candle_close": "2026-12-19 00:00:00",
-    "equity": 100.0,
+    "candle_close": "2026-12-20 00:00:00",
+    "equity": 99.75012493753125,
     "event": null,
-    "price": 47082.8,
-    "reason": "近 14 根涨跌 +0.6%，没过进场线 +5.0%，观望",
-    "signal": 0.0,
-    "target": 0.0
+    "price": 46403.7,
+    "reason": "近 14 根涨跌 +9.3%，超过进场线 +5.0%，梭！",
+    "signal": 1.0,
+    "target": 1.0
   },
   "mode": "paper",
-  "orders": [],
-  "runs": 148,
+  "orders": [
+    "t-ks-a8594c-mxvd2do1"
+  ],
+  "runs": 149,
   "strategy": "tsmom",
   "symbol": "BTC/USDT",
   "timeframe": "1d",
-  "updated_ms": 1797724133142,
+  "updated_ms": 1797741824690,
   "wallet": {
     "budget": 100.0,
-    "cash": 100.0,
-    "entry_equity": null,
-    "entry_price": null,
+    "cash": 0.0,
+    "entry_equity": 100.0,
+    "entry_price": 46519.94173346693,
     "exit_lock": false,
-    "fees_paid": 0.0,
-    "fills": 0,
+    "fees_paid": 0.2,
+    "fills": 1,
     "halted": false,
-    "high_water": null,
+    "high_water": 46426.901849999995,
     "holding": null,
-    "qty": 0.0,
+    "qty": 0.0021496157620519755,
     "realized_pnl": 0.0
   }
 }
