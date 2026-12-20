@@ -3,9 +3,9 @@
   "created_ms": 1793403431442,
   "last": {
     "candle_close": "2026-12-20 00:00:00",
-    "equity": 99.67445846270702,
+    "equity": 100.85932667075006,
     "event": null,
-    "price": 46368.5,
+    "price": 46919.7,
     "reason": "近 14 根涨跌 +9.3%，没破离场线 +0.0%，拿住",
     "signal": 1.0,
     "target": 1.0
@@ -14,11 +14,11 @@
   "orders": [
     "t-ks-a8594c-mxvd2do1"
   ],
-  "runs": 151,
+  "runs": 152,
   "strategy": "tsmom",
   "symbol": "BTC/USDT",
   "timeframe": "1d",
-  "updated_ms": 1797782570955,
+  "updated_ms": 1797796528259,
   "wallet": {
     "budget": 100.0,
     "cash": 0.0,
@@ -28,7 +28,7 @@
     "fees_paid": 0.2,
     "fills": 1,
     "halted": false,
-    "high_water": 46426.901849999995,
+    "high_water": 46919.7,
     "holding": null,
     "qty": 0.0021496157620519755,
     "realized_pnl": 0.0
