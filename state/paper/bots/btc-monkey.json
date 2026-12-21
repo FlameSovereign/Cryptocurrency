@@ -5,7 +5,7 @@
     "candle_close": "2026-12-21 00:00:00",
     "equity": 70.15247993847426,
     "event": null,
-    "price": 44864.3,
+    "price": 44996.8,
     "reason": "猴子说：跑！",
     "signal": 0.0,
     "target": 0.0
@@ -17,11 +17,11 @@
     "t-ks-1734f1-mwoe3agx",
     "t-ks-1734f1-mxsiruyj"
   ],
-  "runs": 155,
+  "runs": 156,
   "strategy": "monkey",
   "symbol": "BTC/USDT",
   "timeframe": "1d",
-  "updated_ms": 1797864841998,
+  "updated_ms": 1797892175501,
   "wallet": {
     "budget": 100.0,
     "cash": 70.15247993847426,
