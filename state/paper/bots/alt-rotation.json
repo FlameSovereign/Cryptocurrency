@@ -3,18 +3,18 @@
   "created_ms": 1793403431442,
   "last": {
     "candle_close": "2026-12-21 00:00:00",
-    "equity": 99.75012493753124,
+    "equity": 96.91810246296411,
     "event": null,
     "holding": "GT/USDT",
-    "price": 6.34,
-    "reason": "第一名 GT +2.9%（近 30 根），梭！",
+    "price": 6.16,
+    "reason": "GT +2.9% 还是第一（近 30 根），拿住",
     "target": "GT/USDT"
   },
   "mode": "paper",
   "orders": [
     "t-ks-3a378c-mxwtlfl4"
   ],
-  "runs": 154,
+  "runs": 155,
   "strategy": "rotation",
   "symbol": "GT/USDT",
   "symbols": [
@@ -25,7 +25,7 @@
     "GT/USDT"
   ],
   "timeframe": "1d",
-  "updated_ms": 1797830053673,
+  "updated_ms": 1797864841214,
   "wallet": {
     "budget": 100.0,
     "cash": 0.0,
