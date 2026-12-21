@@ -1329,3 +1329,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-21 11:06,8,starknet,STRK,Starknet,101,0.0504013148,-0.002581
 2026-12-21 11:06,9,fetch-ai,FET,Artificial Superintelligence Alliance,151,0.07852311347,-5.982
 2026-12-21 11:06,10,near,NEAR,NEAR Protocol,26,2.253901564,-4.304
+2026-12-21 21:16,1,ondo-finance,ONDO,Ondo,71,0.1564356112,-18.73
+2026-12-21 21:16,2,bitcoin,BTC,Bitcoin,1,44762.93578,-3.981
+2026-12-21 21:16,3,solana,SOL,Solana,7,57.11571909,-4.9
+2026-12-21 21:16,4,zcash,ZEC,Zcash,11,620.2502856,-8.212
+2026-12-21 21:16,5,starknet,STRK,Starknet,102,0.04855047614,-9.24
+2026-12-21 21:16,6,internet-computer,ICP,Internet Computer,70,1.438907744,-4.366
+2026-12-21 21:16,7,bittensor,TAO,Bittensor,40,165.08904,-4.137
+2026-12-21 21:16,8,aero,AERO,Aero,117,0.3854933144,-6.635
+2026-12-21 21:16,9,hyperliquid,HYPE,Hyperliquid,10,64.74581301,-4.025
+2026-12-21 21:16,10,ripple,XRP,XRP,6,0.7490320348,-4.414
