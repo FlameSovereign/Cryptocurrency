@@ -1319,3 +1319,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-21 00:40,8,solana,SOL,Solana,7,59.16981424,-1.542
 2026-12-21 00:40,9,pump-fun,PUMP,Pump.fun,67,0.002783556163,-4.839
 2026-12-21 00:40,10,hyperliquid,HYPE,Hyperliquid,10,66.88114693,0.2299
+2026-12-21 11:06,1,ondo-finance,ONDO,Ondo,69,0.1775737288,-18.6
+2026-12-21 11:06,2,bitcoin,BTC,Bitcoin,1,45145.0045,-2.575
+2026-12-21 11:06,3,solana,SOL,Solana,7,57.90767332,-3.038
+2026-12-21 11:06,4,ethereum,ETH,Ethereum,2,1491.95545,-3.578
+2026-12-21 11:06,5,home,HOME,HOME,692,0.004706975732,51.14
+2026-12-21 11:06,6,venice-token,VVV,Venice Token,51,30.26045467,1.72
+2026-12-21 11:06,7,ripple,XRP,XRP,6,0.7585555906,-3.025
+2026-12-21 11:06,8,starknet,STRK,Starknet,101,0.0504013148,-0.002581
+2026-12-21 11:06,9,fetch-ai,FET,Artificial Superintelligence Alliance,151,0.07852311347,-5.982
+2026-12-21 11:06,10,near,NEAR,NEAR Protocol,26,2.253901564,-4.304
