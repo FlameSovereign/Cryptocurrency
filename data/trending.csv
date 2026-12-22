@@ -1359,3 +1359,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-22 10:41,8,starknet,STRK,Starknet,102,0.04648342537,-8.136
 2026-12-22 10:41,9,ethena,ENA,Ethena,48,0.1189102075,-2.855
 2026-12-22 10:41,10,venice-token,VVV,Venice Token,52,29.18172875,-3.605
+2026-12-22 19:35,1,ondo-finance,ONDO,Ondo,73,0.1519548271,-2.331
+2026-12-22 19:35,2,bitcoin,BTC,Bitcoin,1,45219.16373,1.089
+2026-12-22 19:35,3,zcash,ZEC,Zcash,11,598.9458581,-3.257
+2026-12-22 19:35,4,sui,SUI,Sui,36,0.5484024116,-2.196
+2026-12-22 19:35,5,venice-token,VVV,Venice Token,52,28.56151413,-2.321
+2026-12-22 19:35,6,solana,SOL,Solana,7,57.41039062,0.5199
+2026-12-22 19:35,7,canton-network,CC,Canton,23,0.08236995476,6.787
+2026-12-22 19:35,8,starknet,STRK,Starknet,101,0.04882714762,-1.59
+2026-12-22 19:35,9,ripple,XRP,XRP,6,0.7407830084,-0.9019
+2026-12-22 19:35,10,hyperliquid,HYPE,Hyperliquid,10,64.63564704,-0.6367
