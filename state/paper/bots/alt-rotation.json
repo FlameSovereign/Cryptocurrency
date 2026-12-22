@@ -7,7 +7,7 @@
     "event": null,
     "holding": null,
     "price": null,
-    "reason": "最强的 GT 也只有 -5.1%（近 30 根），全篮子没动量，跑！",
+    "reason": "最强的 GT 也只有 -5.1%（近 30 根），拿现金观望",
     "target": null
   },
   "mode": "paper",
@@ -15,7 +15,7 @@
     "t-ks-3a378c-mxwtlfl4",
     "t-ks-3a378c-mxy5xrw6"
   ],
-  "runs": 157,
+  "runs": 158,
   "strategy": "rotation",
   "symbol": "",
   "symbols": [
@@ -26,7 +26,7 @@
     "GT/USDT"
   ],
   "timeframe": "1d",
-  "updated_ms": 1797911251062,
+  "updated_ms": 1797938321846,
   "wallet": {
     "budget": 100.0,
     "cash": 96.98978693050952,
