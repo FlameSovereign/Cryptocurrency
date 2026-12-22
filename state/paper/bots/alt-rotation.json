@@ -2,21 +2,22 @@
   "bot": "alt-rotation",
   "created_ms": 1793403431442,
   "last": {
-    "candle_close": "2026-12-21 00:00:00",
-    "equity": 96.91810246296411,
+    "candle_close": "2026-12-22 00:00:00",
+    "equity": 96.98978693050952,
     "event": null,
-    "holding": "GT/USDT",
-    "price": 6.16,
-    "reason": "GT +2.9% 还是第一（近 30 根），拿住",
-    "target": "GT/USDT"
+    "holding": null,
+    "price": null,
+    "reason": "最强的 GT 也只有 -5.1%（近 30 根），全篮子没动量，跑！",
+    "target": null
   },
   "mode": "paper",
   "orders": [
-    "t-ks-3a378c-mxwtlfl4"
+    "t-ks-3a378c-mxwtlfl4",
+    "t-ks-3a378c-mxy5xrw6"
   ],
-  "runs": 156,
+  "runs": 157,
   "strategy": "rotation",
-  "symbol": "GT/USDT",
+  "symbol": "",
   "symbols": [
     "BTC/USDT",
     "ETH/USDT",
@@ -25,19 +26,19 @@
     "GT/USDT"
   ],
   "timeframe": "1d",
-  "updated_ms": 1797892174740,
+  "updated_ms": 1797911251062,
   "wallet": {
     "budget": 100.0,
-    "cash": 0.0,
-    "entry_equity": 100.0,
-    "entry_price": 6.355881763527054,
+    "cash": 96.98978693050952,
+    "entry_equity": null,
+    "entry_price": null,
     "exit_lock": false,
-    "fees_paid": 0.19999999999999998,
-    "fills": 1,
+    "fees_paid": 0.39436831048198295,
+    "fills": 2,
     "halted": false,
-    "high_water": 6.34317,
-    "holding": "GT/USDT",
-    "qty": 15.733458192039627,
-    "realized_pnl": 0.0
+    "high_water": null,
+    "holding": null,
+    "qty": 0.0,
+    "realized_pnl": -3.010213069490476
   }
 }
