@@ -5,7 +5,7 @@
     "candle_close": "2026-12-23 00:00:00",
     "equity": 98.124459233707,
     "event": null,
-    "price": 47125.3,
+    "price": 47004.5,
     "reason": "近 14 根涨跌 +1.5%，没过进场线 +5.0%，观望",
     "signal": 0.0,
     "target": 0.0
@@ -15,11 +15,11 @@
     "t-ks-a8594c-mxvd2do1",
     "t-ks-a8594c-mxy5xqv0"
   ],
-  "runs": 161,
+  "runs": 162,
   "strategy": "tsmom",
   "symbol": "BTC/USDT",
   "timeframe": "1d",
-  "updated_ms": 1798004879918,
+  "updated_ms": 1798032820779,
   "wallet": {
     "budget": 100.0,
     "cash": 98.124459233707,
