@@ -1399,3 +1399,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-23 19:15,8,hyperliquid,HYPE,Hyperliquid,10,69.02511411,6.72
 2026-12-23 19:15,9,ethereum,ETH,Ethereum,2,1513.34244,2.792
 2026-12-23 19:15,10,bittensor,TAO,Bittensor,40,167.6651425,2.959
+2026-12-24 01:46,1,official-trump,TRUMP,Official Trump,121,0.7594268209,1.76
+2026-12-24 01:46,2,venice-token,VVV,Venice Token,48,32.62044691,12.89
+2026-12-24 01:46,3,ondo-finance,ONDO,Ondo,71,0.1616729933,4.368
+2026-12-24 01:46,4,starknet,STRK,Starknet,100,0.05508621211,-0.2452
+2026-12-24 01:46,5,bitcoin,BTC,Bitcoin,1,47069.43537,-0.3457
+2026-12-24 01:46,6,zcash,ZEC,Zcash,11,702.8375602,-6.841
+2026-12-24 01:46,7,aero,AERO,Aero,118,0.3785683065,-1.206
+2026-12-24 01:46,8,algorand,ALGO,Algorand,65,0.1082118897,-1.394
+2026-12-24 01:46,9,solana,SOL,Solana,7,59.06242901,0.09857
+2026-12-24 01:46,10,bitway,BTW,Bitway,68,1.196540245,7.876
