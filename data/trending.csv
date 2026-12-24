@@ -1409,3 +1409,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-24 01:46,8,algorand,ALGO,Algorand,65,0.1082118897,-1.394
 2026-12-24 01:46,9,solana,SOL,Solana,7,59.06242901,0.09857
 2026-12-24 01:46,10,bitway,BTW,Bitway,68,1.196540245,7.876
+2026-12-24 10:51,1,bitcoin,BTC,Bitcoin,1,48306.96683,2.263
+2026-12-24 10:51,2,venice-token,VVV,Venice Token,47,34.02116827,13.69
+2026-12-24 10:51,3,official-trump,TRUMP,Official Trump,122,0.7674214679,0.4276
+2026-12-24 10:51,4,zcash,ZEC,Zcash,11,754.4073339,6.179
+2026-12-24 10:51,5,starknet,STRK,Starknet,99,0.05821787335,9.197
+2026-12-24 10:51,6,ethereum,ETH,Ethereum,2,1569.953347,3.509
+2026-12-24 10:51,7,ripple,XRP,XRP,6,0.7889901489,2.618
+2026-12-24 10:51,8,bittensor,TAO,Bittensor,39,170.4727501,4.064
+2026-12-24 10:51,9,solana,SOL,Solana,7,60.39611687,2.392
+2026-12-24 10:51,10,pump-fun,PUMP,Pump.fun,62,0.003039031538,17.22
