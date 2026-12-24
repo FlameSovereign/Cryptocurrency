@@ -2,12 +2,12 @@
   "bot": "alt-rotation",
   "created_ms": 1793403431442,
   "last": {
-    "candle_close": "2026-12-23 00:00:00",
+    "candle_close": "2026-12-24 00:00:00",
     "equity": 96.98978693050952,
     "event": null,
     "holding": null,
     "price": null,
-    "reason": "最强的 GT 也只有 -4.8%（近 30 根），拿现金观望",
+    "reason": "最强的 GT 也只有 -7.8%（近 30 根），拿现金观望",
     "target": null
   },
   "mode": "paper",
@@ -15,7 +15,7 @@
     "t-ks-3a378c-mxwtlfl4",
     "t-ks-3a378c-mxy5xrw6"
   ],
-  "runs": 163,
+  "runs": 164,
   "strategy": "rotation",
   "symbol": "",
   "symbols": [
@@ -26,7 +26,7 @@
     "GT/USDT"
   ],
   "timeframe": "1d",
-  "updated_ms": 1798055587479,
+  "updated_ms": 1798070958510,
   "wallet": {
     "budget": 100.0,
     "cash": 96.98978693050952,
