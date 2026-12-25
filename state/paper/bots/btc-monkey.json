@@ -3,9 +3,9 @@
   "created_ms": 1793403433926,
   "last": {
     "candle_close": "2026-12-25 00:00:00",
-    "equity": 69.97718638540462,
+    "equity": 71.2879454303915,
     "event": null,
-    "price": 49457.5,
+    "price": 50383.9,
     "reason": "猴子说：梭！",
     "signal": 1.0,
     "target": 1.0
@@ -18,11 +18,11 @@
     "t-ks-1734f1-mxsiruyj",
     "t-ks-1734f1-my2d7tqe"
   ],
-  "runs": 168,
+  "runs": 169,
   "strategy": "monkey",
   "symbol": "BTC/USDT",
   "timeframe": "1d",
-  "updated_ms": 1798165342023,
+  "updated_ms": 1798193474828,
   "wallet": {
     "budget": 100.0,
     "cash": 0.0,
@@ -32,7 +32,7 @@
     "fees_paid": 0.8730233887617223,
     "fills": 5,
     "halted": false,
-    "high_water": 49482.228749999995,
+    "high_water": 50383.9,
     "holding": null,
     "qty": 0.0014148953421706438,
     "realized_pnl": -29.847520061525742
