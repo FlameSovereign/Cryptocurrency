@@ -2,11 +2,11 @@
   "bot": "btc-momentum",
   "created_ms": 1793403431442,
   "last": {
-    "candle_close": "2026-12-24 00:00:00",
+    "candle_close": "2026-12-25 00:00:00",
     "equity": 98.124459233707,
     "event": null,
-    "price": 48524.1,
-    "reason": "近 14 根涨跌 -6.7%，没过进场线 +5.0%，观望",
+    "price": 49461.7,
+    "reason": "近 14 根涨跌 +4.9%，没过进场线 +5.0%，观望",
     "signal": 0.0,
     "target": 0.0
   },
@@ -15,11 +15,11 @@
     "t-ks-a8594c-mxvd2do1",
     "t-ks-a8594c-mxy5xqv0"
   ],
-  "runs": 167,
+  "runs": 168,
   "strategy": "tsmom",
   "symbol": "BTC/USDT",
   "timeframe": "1d",
-  "updated_ms": 1798146834436,
+  "updated_ms": 1798165339289,
   "wallet": {
     "budget": 100.0,
     "cash": 98.124459233707,

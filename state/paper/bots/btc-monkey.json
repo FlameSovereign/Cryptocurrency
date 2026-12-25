@@ -2,38 +2,39 @@
   "bot": "btc-monkey",
   "created_ms": 1793403433926,
   "last": {
-    "candle_close": "2026-12-24 00:00:00",
-    "equity": 70.15247993847426,
+    "candle_close": "2026-12-25 00:00:00",
+    "equity": 69.97718638540462,
     "event": null,
-    "price": 48529.8,
-    "reason": "猴子说：跑！",
-    "signal": 0.0,
-    "target": 0.0
+    "price": 49457.5,
+    "reason": "猴子说：梭！",
+    "signal": 1.0,
+    "target": 1.0
   },
   "mode": "paper",
   "orders": [
     "t-ks-1734f1-mvvm3lxj",
     "t-ks-1734f1-mw4aq2k0",
     "t-ks-1734f1-mwoe3agx",
-    "t-ks-1734f1-mxsiruyj"
+    "t-ks-1734f1-mxsiruyj",
+    "t-ks-1734f1-my2d7tqe"
   ],
-  "runs": 167,
+  "runs": 168,
   "strategy": "monkey",
   "symbol": "BTC/USDT",
   "timeframe": "1d",
-  "updated_ms": 1798146836723,
+  "updated_ms": 1798165342023,
   "wallet": {
     "budget": 100.0,
-    "cash": 70.15247993847426,
-    "entry_equity": null,
-    "entry_price": null,
+    "cash": 0.0,
+    "entry_equity": 70.15247993847426,
+    "entry_price": 49581.391533066126,
     "exit_lock": false,
-    "fees_paid": 0.7327184288847737,
-    "fills": 4,
+    "fees_paid": 0.8730233887617223,
+    "fills": 5,
     "halted": false,
-    "high_water": null,
+    "high_water": 49482.228749999995,
     "holding": null,
-    "qty": 0.0,
+    "qty": 0.0014148953421706438,
     "realized_pnl": -29.847520061525742
   }
 }
