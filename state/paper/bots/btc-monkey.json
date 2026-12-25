@@ -3,9 +3,9 @@
   "created_ms": 1793403433926,
   "last": {
     "candle_close": "2026-12-25 00:00:00",
-    "equity": 69.89483947649029,
+    "equity": 70.5408806897254,
     "event": null,
-    "price": 49399.3,
+    "price": 49855.9,
     "reason": "猴子说：梭！",
     "signal": 1.0,
     "target": 1.0
@@ -18,11 +18,11 @@
     "t-ks-1734f1-mxsiruyj",
     "t-ks-1734f1-my2d7tqe"
   ],
-  "runs": 170,
+  "runs": 171,
   "strategy": "monkey",
   "symbol": "BTC/USDT",
   "timeframe": "1d",
-  "updated_ms": 1798220213387,
+  "updated_ms": 1798238599955,
   "wallet": {
     "budget": 100.0,
     "cash": 0.0,
