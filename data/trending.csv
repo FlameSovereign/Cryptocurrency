@@ -1439,3 +1439,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-25 01:41,8,ondo-us-dollar-yield,USDY,Ondo US Dollar Yield,36,1.156622715,-0.09935
 2026-12-25 01:41,9,lighter,LIT,Lighter,84,2.556488754,10.66
 2026-12-25 01:41,10,antseed,ANTS,AntSeed,661,0.5174314401,40.13
+2026-12-25 11:00,1,zcash,ZEC,Zcash,11,822.6373972,9.853
+2026-12-25 11:00,2,official-trump,TRUMP,Official Trump,121,0.7875571004,2.671
+2026-12-25 11:00,3,bitcoin,BTC,Bitcoin,1,50518.74556,4.775
+2026-12-25 11:00,4,solana,SOL,Solana,7,62.45805694,3.564
+2026-12-25 11:00,5,monad,MON,Monad,129,0.009333673155,7.103
+2026-12-25 11:00,6,ethena,ENA,Ethena,43,0.1326401038,1.15
+2026-12-25 11:00,7,venice-token,VVV,Venice Token,48,32.80452471,-3.896
+2026-12-25 11:00,8,ondo-finance,ONDO,Ondo,72,0.1640394337,-0.651
+2026-12-25 11:00,9,ethereum,ETH,Ethereum,2,1617.110603,3.208
+2026-12-25 11:00,10,pi-network,PI,Pi Network,82,0.05674321876,4.322
