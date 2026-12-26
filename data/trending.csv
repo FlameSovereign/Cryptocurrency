@@ -1459,3 +1459,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-25 18:56,8,uniswap,UNI,Uniswap,28,4.425140007,0.1705
 2026-12-25 18:56,9,pi-network,PI,Pi Network,83,0.05596149784,1.993
 2026-12-25 18:56,10,useless-3,USELESS,Useless Coin,196,0.1201247937,5.821
+2026-12-26 01:36,1,official-trump,TRUMP,Official Trump,122,0.7762630802,1.69
+2026-12-26 01:36,2,bitcoin,BTC,Bitcoin,1,49974.48255,1.146
+2026-12-26 01:36,3,zcash,ZEC,Zcash,11,815.9593447,1.53
+2026-12-26 01:36,4,pump-fun,PUMP,Pump.fun,62,0.003164725598,-0.4313
+2026-12-26 01:36,5,solana,SOL,Solana,7,61.3853307,-0.003659
+2026-12-26 01:36,6,monad,MON,Monad,132,0.008981266993,0.521
+2026-12-26 01:36,7,lighter,LIT,Lighter,80,2.649883366,4.445
+2026-12-26 01:36,8,hyperliquid,HYPE,Hyperliquid,10,70.0463365,-0.02055
+2026-12-26 01:36,9,venice-token,VVV,Venice Token,48,32.61129812,-1.872
+2026-12-26 01:36,10,ethereum,ETH,Ethereum,2,1590.914102,1.73
