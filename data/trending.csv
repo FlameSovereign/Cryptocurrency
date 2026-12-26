@@ -1469,3 +1469,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-26 01:36,8,hyperliquid,HYPE,Hyperliquid,10,70.0463365,-0.02055
 2026-12-26 01:36,9,venice-token,VVV,Venice Token,48,32.61129812,-1.872
 2026-12-26 01:36,10,ethereum,ETH,Ethereum,2,1590.914102,1.73
+2026-12-26 10:31,1,bitcoin,BTC,Bitcoin,1,48897.62834,-3.005
+2026-12-26 10:31,2,ondo-finance,ONDO,Ondo,73,0.1547218985,-5.456
+2026-12-26 10:31,3,solana,SOL,Solana,7,59.76404929,-3.83
+2026-12-26 10:31,4,skyai,SKYAI,SkyAI,219,0.1050683203,27.84
+2026-12-26 10:31,5,zcash,ZEC,Zcash,11,801.4221196,-2.638
+2026-12-26 10:31,6,hyperliquid,HYPE,Hyperliquid,10,69.12799814,-1.105
+2026-12-26 10:31,7,sky,SKY,Sky,65,0.04303508848,-3.283
+2026-12-26 10:31,8,venice-token,VVV,Venice Token,48,32.67433616,-0.1467
+2026-12-26 10:31,9,lighter,LIT,Lighter,82,2.578007529,3.206
+2026-12-26 10:31,10,monero,XMR,Monero,15,399.3182423,3.235
