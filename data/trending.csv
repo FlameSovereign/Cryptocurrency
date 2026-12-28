@@ -1529,3 +1529,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-27 19:57,8,hyperliquid,HYPE,Hyperliquid,10,70.49520229,0.8714
 2026-12-27 19:57,9,venice-token,VVV,Venice Token,47,32.82013722,-1.001
 2026-12-27 19:57,10,ondo-finance,ONDO,Ondo,72,0.1557953107,1.055
+2026-12-28 01:34,1,venice-token,VVV,Venice Token,48,32.03801474,-2.963
+2026-12-28 01:34,2,bitcoin,BTC,Bitcoin,1,49081.52286,-0.3778
+2026-12-28 01:34,3,starknet,STRK,Starknet,99,0.0575194747,-6.132
+2026-12-28 01:34,4,lighter,LIT,Lighter,81,2.575405648,-2.002
+2026-12-28 01:34,5,near,NEAR,NEAR Protocol,27,2.192191537,-1.751
+2026-12-28 01:34,6,hyperliquid,HYPE,Hyperliquid,10,69.27892619,0.009486
+2026-12-28 01:34,7,pump-fun,PUMP,Pump.fun,59,0.003297359048,5.939
+2026-12-28 01:34,8,spx6900,SPX,SPX6900,127,0.2733281852,4.132
+2026-12-28 01:34,9,algorand,ALGO,Algorand,66,0.1024998012,-3.161
+2026-12-28 01:34,10,solana,SOL,Solana,7,59.67062808,-0.2099
