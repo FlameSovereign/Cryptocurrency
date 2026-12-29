@@ -1579,3 +1579,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-29 17:29,8,bittensor,TAO,Bittensor,37,176.6617035,0.753
 2026-12-29 17:29,9,canton-network,CC,Canton,22,0.0940130217,12.88
 2026-12-29 17:29,10,bitcoin,BTC,Bitcoin,1,48254.2334,-0.7509
+2026-12-29 23:53,1,venice-token,VVV,Venice Token,43,35.54724133,-3.174
+2026-12-29 23:53,2,magma-finance,MAGMA,Magma Finance,78,3.543348476,229.5
+2026-12-29 23:53,3,hyperliquid,HYPE,Hyperliquid,10,64.66225808,-6.347
+2026-12-29 23:53,4,starknet,STRK,Starknet,97,0.05853972871,7.927
+2026-12-29 23:53,5,tezos,XTZ,Tezos,144,0.1765918271,-1.712
+2026-12-29 23:53,6,bittensor,TAO,Bittensor,36,178.006341,0.1725
+2026-12-29 23:53,7,near,NEAR,NEAR Protocol,26,2.285717006,4.468
+2026-12-29 23:53,8,solana,SOL,Solana,7,59.29826119,-1.143
+2026-12-29 23:53,9,pump-fun,PUMP,Pump.fun,58,0.003421307339,-2.479
+2026-12-29 23:53,10,monero,XMR,Monero,14,395.9742922,0.7589
