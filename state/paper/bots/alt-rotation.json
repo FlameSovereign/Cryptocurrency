@@ -15,7 +15,7 @@
     "t-ks-3a378c-mxwtlfl4",
     "t-ks-3a378c-mxy5xrw6"
   ],
-  "runs": 192,
+  "runs": 193,
   "strategy": "rotation",
   "symbol": "",
   "symbols": [
@@ -26,7 +26,7 @@
     "GT/USDT"
   ],
   "timeframe": "1d",
-  "updated_ms": 1798733724408,
+  "updated_ms": 1798756538915,
   "wallet": {
     "budget": 100.0,
     "cash": 96.98978693050952,
