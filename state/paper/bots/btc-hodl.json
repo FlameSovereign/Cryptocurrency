@@ -3,9 +3,9 @@
   "created_ms": 1793403433448,
   "last": {
     "candle_close": "2026-12-31 00:00:00",
-    "equity": 66.2377993362981,
+    "equity": 63.94720333613062,
     "event": null,
-    "price": 51316.6,
+    "price": 49542.0,
     "reason": "拿住不动",
     "signal": 1.0,
     "target": 1.0
@@ -14,11 +14,11 @@
   "orders": [
     "t-ks-27dee6-mvvm3lk8"
   ],
-  "runs": 191,
+  "runs": 192,
   "strategy": "hodl",
   "symbol": "BTC/USDT",
   "timeframe": "1d",
-  "updated_ms": 1798703464031,
+  "updated_ms": 1798733725150,
   "wallet": {
     "budget": 100.0,
     "cash": 0.0,
