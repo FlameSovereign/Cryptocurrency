@@ -1639,3 +1639,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-31 17:28,8,venice-token,VVV,Venice Token,44,34.65886821,-2.667
 2026-12-31 17:28,9,starknet,STRK,Starknet,82,0.07547647133,6.119
 2026-12-31 17:28,10,magma-finance,MAGMA,Magma Finance,97,2.570452108,-62.99
+2026-12-31 23:51,1,zcash,ZEC,Zcash,10,1011.096451,3.576
+2026-12-31 23:51,2,official-trump,TRUMP,Official Trump,124,0.7316380539,-5.027
+2026-12-31 23:51,3,venice-token,VVV,Venice Token,44,34.87101677,-4.129
+2026-12-31 23:51,4,bittensor,TAO,Bittensor,42,155.7647488,-0.5617
+2026-12-31 23:51,5,magma-finance,MAGMA,Magma Finance,89,2.858834853,-20.03
+2026-12-31 23:51,6,solana,SOL,Solana,7,59.58260949,-0.8381
+2026-12-31 23:51,7,bitcoin,BTC,Bitcoin,1,49219.67082,-1.078
+2026-12-31 23:51,8,sui,SUI,Sui,36,0.5469844416,-0.5912
+2026-12-31 23:51,9,pump-fun,PUMP,Pump.fun,55,0.003665591405,5.488
+2026-12-31 23:51,10,stellar,XLM,Stellar,22,0.1060948437,-1.567
