@@ -1629,3 +1629,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2026-12-31 07:10,8,popcat,POPCAT,Popcat,576,0.02728188317,15.82
 2026-12-31 07:10,9,venice-token,VVV,Venice Token,42,36.59273345,1.008
 2026-12-31 07:10,10,quant-network,QNT,Quant,46,117.0049602,1.974
+2026-12-31 17:28,1,bitcoin,BTC,Bitcoin,1,49119.40501,1.039
+2026-12-31 17:28,2,ondo-finance,ONDO,Ondo,80,0.1311536059,-8.211
+2026-12-31 17:28,3,ethereum,ETH,Ethereum,2,1581.808015,0.9648
+2026-12-31 17:28,4,zcash,ZEC,Zcash,10,1014.463489,7.065
+2026-12-31 17:28,5,solana,SOL,Solana,7,59.26408832,-0.1511
+2026-12-31 17:28,6,bittensor,TAO,Bittensor,42,156.5783282,2.886
+2026-12-31 17:28,7,hyperliquid,HYPE,Hyperliquid,11,69.50480792,6.732
+2026-12-31 17:28,8,venice-token,VVV,Venice Token,44,34.65886821,-2.667
+2026-12-31 17:28,9,starknet,STRK,Starknet,82,0.07547647133,6.119
+2026-12-31 17:28,10,magma-finance,MAGMA,Magma Finance,97,2.570452108,-62.99
