@@ -1659,3 +1659,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2027-01-01 07:31,8,zama,ZAMA,Zama,235,0.0390571599,-5.723
 2027-01-01 07:31,9,layerzero,ZRO,LayerZero,106,0.567507936,-3.506
 2027-01-01 07:31,10,stonk-3,STONK,STONK,383,0.06375344668,-13.1
+2027-01-01 17:39,1,venice-token,VVV,Venice Token,38,39.54818603,13.9
+2027-01-01 17:39,2,magma-finance,MAGMA,Magma Finance,78,3.603697174,40.74
+2027-01-01 17:39,3,pump-fun,PUMP,Pump.fun,54,0.003870110781,7.424
+2027-01-01 17:39,4,bitcoin,BTC,Bitcoin,1,49282.1572,0.2957
+2027-01-01 17:39,5,hyperliquid,HYPE,Hyperliquid,11,73.70589704,5.953
+2027-01-01 17:39,6,official-trump,TRUMP,Official Trump,124,0.7451554884,3.162
+2027-01-01 17:39,7,near,NEAR,NEAR Protocol,24,2.716963269,8.03
+2027-01-01 17:39,8,zcash,ZEC,Zcash,10,1043.685218,2.88
+2027-01-01 17:39,9,ethereum,ETH,Ethereum,2,1623.785016,2.683
+2027-01-01 17:39,10,bittensor,TAO,Bittensor,43,153.9463519,-0.2005
