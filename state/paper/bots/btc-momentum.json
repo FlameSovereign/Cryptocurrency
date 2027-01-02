@@ -3,9 +3,9 @@
   "created_ms": 1793403431442,
   "last": {
     "candle_close": "2027-01-02 00:00:00",
-    "equity": 93.16038396627393,
+    "equity": 92.73511133779189,
     "event": null,
-    "price": 47163.7,
+    "price": 46948.4,
     "reason": "近 14 根涨跌 +3.6%，没破离场线 +0.0%，拿住",
     "signal": 1.0,
     "target": 1.0
@@ -16,11 +16,11 @@
     "t-ks-a8594c-mxy5xqv0",
     "t-ks-a8594c-my3tqu38"
   ],
-  "runs": 197,
+  "runs": 198,
   "strategy": "tsmom",
   "symbol": "BTC/USDT",
   "timeframe": "1d",
-  "updated_ms": 1798854872552,
+  "updated_ms": 1798880349457,
   "wallet": {
     "budget": 100.0,
     "cash": 0.0,
