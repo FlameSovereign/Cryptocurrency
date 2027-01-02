@@ -1669,3 +1669,13 @@ time_utc,rank,id,symbol,name,market_cap_rank,price_usd,change_24h_pct
 2027-01-01 17:39,8,zcash,ZEC,Zcash,10,1043.685218,2.88
 2027-01-01 17:39,9,ethereum,ETH,Ethereum,2,1623.785016,2.683
 2027-01-01 17:39,10,bittensor,TAO,Bittensor,43,153.9463519,-0.2005
+2027-01-02 00:01,1,official-trump,TRUMP,Official Trump,124,0.7067044116,-3.786
+2027-01-02 00:01,2,bitcoin,BTC,Bitcoin,1,47338.81335,-4.072
+2027-01-02 00:01,3,venice-token,VVV,Venice Token,42,36.41858546,4.951
+2027-01-02 00:01,4,hyperliquid,HYPE,Hyperliquid,11,70.00325897,0.002387
+2027-01-02 00:01,5,bittensor,TAO,Bittensor,45,145.3839772,-6.873
+2027-01-02 00:01,6,quant-network,QNT,Quant,43,119.7585171,4.795
+2027-01-02 00:01,7,starknet,STRK,Starknet,84,0.07321790725,-5.265
+2027-01-02 00:01,8,internet-computer,ICP,Internet Computer,70,1.351641867,-2.688
+2027-01-02 00:01,9,ultima,ULTIMA,Ultima,593,237.6367446,-74.94
+2027-01-02 00:01,10,solana,SOL,Solana,7,58.55273778,-2.013
